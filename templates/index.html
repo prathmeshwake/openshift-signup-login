@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<h1>Welcome</h1><p class="muted">A simple signup and login application backed by MySQL.</p>
+<div class="actions"><a class="button" href="{{ url_for('signup') }}">Create account</a><a class="button secondary" href="{{ url_for('login') }}">Login</a></div>
+{% endblock %}
